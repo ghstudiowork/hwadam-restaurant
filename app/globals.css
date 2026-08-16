@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
+/*
+ * 화담 고정 브랜드 팔레트 — BLACK STONE / DARK WALNUT / WARM AMBER /
+ * CHARCOAL / SMOKE / HANWOO. 임의로 색을 추가하지 말고 이 6개 토큰만 사용.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-black-stone: #121110;
+  --color-charcoal: #0b0a08;
+  --color-dark-walnut: #2a1b12;
+  --color-warm-ivory: #f3eae0;
+  --color-warm-amber: #d97a34;
+  --color-warm-amber-glow: #ff9354;
+  --color-smoke: #a39a8c;
+  --color-hanwoo: #c1503a;
+
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-black-stone: var(--color-black-stone);
+  --color-charcoal: var(--color-charcoal);
+  --color-dark-walnut: var(--color-dark-walnut);
+  --color-warm-ivory: var(--color-warm-ivory);
+  --color-warm-amber: var(--color-warm-amber);
+  --color-warm-amber-glow: var(--color-warm-amber-glow);
+  --color-smoke: var(--color-smoke);
+  --color-hanwoo: var(--color-hanwoo);
+
+  --font-serif-kr: var(--font-noto-serif-kr);
+  --font-sans-kr: var(--font-noto-sans-kr);
+
+  --ease-cinematic: var(--ease-cinematic);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* 1440px+ 전용 Desktop editorial breakpoint — `dt:` 유틸리티로 사용 */
+@theme {
+  --breakpoint-dt: 90rem;
+}
+
+html {
+  background: var(--color-charcoal);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-charcoal);
+  color: var(--color-warm-ivory);
+  font-family: var(--font-sans-kr), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }
