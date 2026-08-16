@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { fireBreakAssets } from "@/lib/assets";
+import { fireBreakAssets } from "@/lib/v1/assets";
 
 gsap.registerPlugin(ScrollTrigger);
 

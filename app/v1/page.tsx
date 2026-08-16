@@ -1,9 +1,9 @@
-import Hero from "@/components/sections/Hero";
-import BrandStory from "@/components/sections/BrandStory";
-import SignatureMenu from "@/components/sections/SignatureMenu";
-import Craft from "@/components/sections/Craft";
-import FireVisualBreak from "@/components/sections/FireVisualBreak";
-import Space from "@/components/sections/Space";
+import Hero from "@/components/v1/sections/Hero";
+import BrandStory from "@/components/v1/sections/BrandStory";
+import SignatureMenu from "@/components/v1/sections/SignatureMenu";
+import Craft from "@/components/v1/sections/Craft";
+import FireVisualBreak from "@/components/v1/sections/FireVisualBreak";
+import Space from "@/components/v1/sections/Space";
 
 export default function Home() {
   return (

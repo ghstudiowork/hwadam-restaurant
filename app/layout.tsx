@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Noto_Serif_KR, Noto_Sans_KR } from "next/font/google";
-import LenisProvider from "@/components/motion/LenisProvider";
-import Nav from "@/components/layout/Nav";
 import "./globals.css";
 
 const notoSerifKR = Noto_Serif_KR({
@@ -28,10 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${notoSerifKR.variable} ${notoSansKR.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-charcoal text-warm-ivory">
-        <LenisProvider>
-          <Nav />
-          {children}
-        </LenisProvider>
+        {children}
       </body>
     </html>
   );

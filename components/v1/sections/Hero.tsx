@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CustomEase } from "gsap/CustomEase";
-import { heroAssets } from "@/lib/assets";
+import { heroAssets } from "@/lib/v1/assets";
 
 gsap.registerPlugin(ScrollTrigger, CustomEase);
 
