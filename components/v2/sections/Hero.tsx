@@ -252,7 +252,13 @@ export default function Hero() {
           <span className="font-sans-kr text-xs tracking-[0.28em] text-warm-amber uppercase">
             Korean Charcoal Dining
           </span>
-          <p className="font-sans-kr text-sm leading-relaxed text-warm-ivory/70">
+          {/* description은 mobile(<md, 768px)에서만 숨긴다 — 좁은 폭에서
+              3줄로 줄바꿈되며 steak(top ~21%) 쪽으로 내려와 겹쳤다. steak
+              위치/크기는 건드리지 않고 텍스트만 뺀다. tablet(md~dt)에서는
+              겹칠 만큼 세로 폭이 좁지 않으므로 그대로 노출. flex-col
+              gap이라 hidden 처리해도(display:none) 남는 gap이 생기지
+              않는다. */}
+          <p className="hidden font-sans-kr text-sm leading-relaxed text-warm-ivory/70 md:block">
             좋은 사람과의 대화가 깊어지는 곳, 화담은 오직 불과 사람, 그리고
             시간만으로 맛을 디자인합니다.
           </p>
